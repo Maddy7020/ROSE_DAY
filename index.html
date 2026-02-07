@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You 🌹</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #ffe6ec;
+            font-family: "Segoe UI", cursive;
+            overflow-x: hidden;
+        }
+
+        /* COMMON */
+        .page {
+            display: none;
+        }
+        .page.active {
+            display: block;
+        }
+
+        /* 🌸 WELCOME PAGE */
+        .center-page {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .welcome-box {
+            background: rgba(255,255,255,0.9);
+            padding: 40px 50px;
+            border-radius: 25px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .welcome-box h1 {
+            font-size: 44px;
+            color: #c2185b;
+            margin-bottom: 10px;
+        }
+
+        .welcome-box h2 {
+            font-size: 28px;
+            color: #880e4f;
+            margin-bottom: 30px;
+        }
+
+        .big-rose {
+            width: 280px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .big-rose:hover {
+            transform: scale(1.15);
+        }
+
+        /* 🌹 ROSE BORDER PAGE */
+        .rose-border {
+            min-height: 100vh;
+            padding: 60px;
+            box-sizing: border-box;
+            background:
+                url("rose-petals.png") top repeat-x,
+                url("rose-petals.png") bottom repeat-x,
+                url("rose-petals.png") left repeat-y,
+                url("rose-petals.png") right repeat-y;
+            background-size: 120px 120px;
+        }
+
+        .plain-border {
+            min-height: 100vh;
+            padding: 60px;
+            box-sizing: border-box;
+        }
+
+        .content {
+            max-width: 850px;
+            margin: auto;
+            background: rgba(255,255,255,0.88);
+            border-radius: 25px;
+            padding: 35px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #c2185b;
+            font-size: 42px;
+            margin-bottom: 25px;
+        }
+
+        .image-box img {
+            width: 100%;
+            max-width: 360px;
+            border-radius: 20px;
+            border: 6px solid #f8bbd0;
+        }
+
+        .message {
+            font-size: 20px;
+            color: #444;
+            line-height: 1.8;
+            text-align: justify;
+            margin-top: 20px;
+        }
+
+        /* 🌹 ROSE BUTTON */
+        .rose-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            margin-top: 30px;
+        }
+
+        .rose-btn img {
+            width: 80px;
+            transition: transform 0.3s ease;
+        }
+
+        .rose-btn img:hover {
+            transform: scale(1.15);
+        }
+
+        /* 🌹 POPUP ROSE EMOJI */
+        .rose-popup {
+            position: fixed;
+            bottom: 0;
+            font-size: 28px;
+            animation: floatUp 3s ease-out forwards;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) scale(0.8);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-320px) scale(1.4);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- 🎵 BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="khat.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🌸 PAGE 0 : WELCOME -->
+<div class="page active" id="page0">
+    <div class="center-page">
+        <div class="welcome-box">
+            <h1>Welcome 🌹</h1>
+            <h2>My Ladoooo ❤️</h2>
+
+            <img src="welcome.png" class="big-rose"
+                 onclick="startExperience()" alt="Rose">
+        </div>
+    </div>
+</div>
+
+<!-- 🌹 PAGE 1 -->
+<div class="page" id="page1">
+    <div class="rose-border">
+        <div class="content">
+            <h1>Happy Rose Day ❤️<br>🌹 LADOOO 🌹</h1>
+
+            <div class="image-box">
+                <img src="rose_ladoo.png" alt="My Love">
+            </div>
+
+            <button class="rose-btn" onclick="nextPage()">
+                <img src="rose.png">
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- 📖 PAGE 2 -->
+<div class="page" id="page2">
+    <div class="plain-border">
+        <div class="content">
+            <h1>For You 🌹</h1>
+
+            <div class="message">
+                <p>Firstly, Happy Rose Day ladoooo 🌹 
+                    plzz wach jast kahi nahi lihil 
+                Tu ithe asti tr real wal dil ast but tu nahiye muddam nahi yet ikde 😞
+            </p>
+                <p>Tula mahiti Rose Day ahe,
+                    tyat tu gulabapeksha pan jast sundar ahes 💖 
+                    Pn gulabapeksha sundar hoycha asel tr thoda raag anun dayacha,
+                    mg huh kart lal gulab banate tu 😅
+                </p>
+                    <p>jast kahi bolnar nahi me. 
+                    Happy Rose Day ladooo 💕
+                     Nehmi hasat raha, anadi raha, ani mazi raha.
+                    </p>
+                    <p>Cutie pie, my Disney Princess ladooo ahes tu ✨ 
+                    Khoop jast cute ahes—evdhi cute ki infinite loop madhe takav lagel 😄</p>
+                <p>No matter the distance, my heart always chooses you ❤️</p>
+                <p>Happy Rose Day, my Disney Princess 😘</p>
+            </div>
+
+            <button class="rose-btn" onclick="prevPage()">
+                <img src="rose.png">
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    function createRosePopup() {
+        const rose = document.createElement("div");
+        rose.className = "rose-popup";
+        rose.innerText = "🌹";
+
+        rose.style.left = Math.random() * window.innerWidth + "px";
+        rose.style.fontSize = (24 + Math.random() * 20) + "px";
+
+        document.body.appendChild(rose);
+
+        setTimeout(() => rose.remove(), 3000);
+    }
+
+    function startRoseRain() {
+        setInterval(createRosePopup, 1200);
+    }
+
+    function startExperience() {
+        document.getElementById("bgMusic").play();
+
+        document.getElementById("page0").classList.remove("active");
+        document.getElementById("page1").classList.add("active");
+
+        startRoseRain();
+
+        for (let i = 0; i < 10; i++) {
+            setTimeout(createRosePopup, i * 120);
+        }
+    }
+
+    function nextPage() {
+        document.getElementById("page1").classList.remove("active");
+        document.getElementById("page2").classList.add("active");
+    }
+
+    function prevPage() {
+        document.getElementById("page2").classList.remove("active");
+        document.getElementById("page1").classList.add("active");
+    }
+</script>
+
+</body>
+</html>
